@@ -1,4 +1,4 @@
-# IRON CONTRACT ? reusable game development skills
+# IRON CONTRACT — reusable game development skills
 
 A public collection of original, practical workflows and lessons from developing an isometric 3D game in Godot. These are compact, task-focused guides to help humans and coding agents make better decisions, rather than a game download or a source-code mirror.
 
@@ -8,7 +8,7 @@ Each directory contains a `SKILL.md` with triggers, procedure, acceptance checks
 
 | Skill | Use it for |
 |---|---|
-| [Project delivery](skills/project-delivery/SKILL.md) | Evidence-based sprints, recovery, what ?done? means |
+| [Project delivery](skills/project-delivery/SKILL.md) | Evidence-based sprints, recovery, what “done” means |
 | [Storage and loading](skills/storage-and-loading/SKILL.md) | Actual export bytes, dependencies, responsive menus |
 | [Texture import and sharing](skills/texture-import-and-sharing/SKILL.md) | Duplicate textures, platform-specific compression |
 | [Screen-space LOD](skills/screen-space-lod/SKILL.md) | Useful detail, stable transitions and frame pacing |
